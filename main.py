@@ -6,7 +6,7 @@ import requests
 
 WEBHOOK_URL = os.environ.get("DISCORD_WEBHOOK_URL")
 SCRAPER_API_KEY = os.environ.get("SCRAPER_API_KEY")
-KEYWORDS = ["수용소", "말머리", "테스트"]  # 감시할 키워드 목록
+KEYWORDS = ["수용소"]  # 감시할 키워드 목록
 SENT_FILE = "sent_posts.json"
 
 def load_sent_posts():
